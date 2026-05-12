@@ -23,7 +23,7 @@
     "remark-gfm": "^4.0.1"
   },
   "engines": {
-    "node": "20.x"
+    "node": ">=18"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
